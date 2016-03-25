@@ -68,4 +68,4 @@ The examine necessity of document modification is one of the checkpoints of revi
 
 # Communication
 
-Communication via JIRA is highly required. Emails can be used as a supplementary way to let team to notice the issue and/or comment link.
+Communication via [JIRA](http://jira.cubrid.org/browse/CBRD) is highly required. Emails can be used as a supplementary way to let team to notice the issue and/or comment link.
