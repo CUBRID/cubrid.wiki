@@ -47,10 +47,6 @@ Hotfixes will be rarely provided to a particular client who has a difficulty to 
 
 We will discuss hotfix with a client, actually customer support. The most important fact would be difficulties of the client to upgrade to the latest patch version.
 
-# Legacy Issues
-
-When you find a legacy issue during development, please open an issue to CUBRIDSUS project of JIRA. A link between two issues will greatly help others to follow it. A patch issue should be dealt with CUBRIDSUS project rather than CBRD which will only be used for 10.0 and later. The triage for patches will handle the case. 
-
 # Code Review & Checkin Message
 
 Developers submit a code review with a pull request. 
