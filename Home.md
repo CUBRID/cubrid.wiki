@@ -4,7 +4,7 @@ This wiki page shows our working process.
 
 # Branching
 
-We are going to adopt [Vincent Drissen Model](nvie.com/posts/a-successful-git-branching-model/) with tweaks. Since we are going to work on GitHub, developers will fork the project and develop. Please refer [the first figure](www.dalescott.net/wp-content/uploads/2012/09/centralized-github-4.png) of [the page](http://www.dalescott.net/2012/09/14/using-gitflow-with-githubs-fork-pull-model/).
+We are going to adopt [Vincent Drissen Model](http://nvie.com/posts/a-successful-git-branching-model/) with tweaks. Since we are going to work on GitHub, developers will fork the project and develop. Please refer [the first figure](http://www.dalescott.net/wp-content/uploads/2012/09/centralized-github-4.png) of [the page](http://www.dalescott.net/2012/09/14/using-gitflow-with-githubs-fork-pull-model/).
 
 
 Differences from Vicent Drissen Model:
@@ -24,7 +24,7 @@ Hotfixes are rarely provided to a client who has a difficulty to upgrade up to t
 
 Release tags for major and minor versions are on **master** branch, while those for patches and hotfixes are on their **release** branches. 
 
-You may use [git flow](danielkummer.github.io/git-flow-cheatsheet/index.html) which provides high level commands for Vincent Drissen Model for convenience.
+You may use [git flow](http://danielkummer.github.io/git-flow-cheatsheet/index.html) which provides high level commands for Vincent Drissen Model for convenience.
 
 # JIRA Workflow
 
