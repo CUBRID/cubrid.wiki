@@ -26,6 +26,10 @@ Release tags for major and minor versions are on **master** branch, while those 
 
 You may use [git flow](http://danielkummer.github.io/git-flow-cheatsheet/index.html) which provides high level commands for Vincent Drissen Model for convenience.
 
+# Issue Tracker
+
+We are using [JIRA](http://jira.cubrid.org/browse/CBRD). Please visit [JIRA](http://jira.cubrid.org/browse/CBRD) to browse issues and report an issue. 
+
 # JIRA Workflow
 
 ## Status
@@ -68,4 +72,4 @@ The examine necessity of document modification is one of the checkpoints of revi
 
 # Communication
 
-Communication via [JIRA](http://jira.cubrid.org/browse/CBRD) is highly required. Emails can be used as a supplementary way to let team to notice the issue and/or comment link.
+Communication via [JIRA](http://jira.cubrid.org/browse/CBRD) is highly required. Emails can be used as a supplementary way to let team to notice the issue and/or a comment link.
