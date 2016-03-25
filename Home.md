@@ -57,7 +57,7 @@ Developers submit a code review with a pull request.
 
 Checkin Message would be 
 
-  `[CBRD-\<issue-number\>] description`
+  `[CBRD-<issue-number>] description`
 
 Please notice that [CR] is not required any more. 
 
