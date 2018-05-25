@@ -49,7 +49,7 @@ There are two types of version in JIRA:
 * Permanent Version: versions for major, minor and patch releases, e.g, banana pie(10.1), cherry
 * Transient Version(subversion): versions for task branches, e.g, DWB_cherry
 
-Transient versions are particular versions for long tasks. It will be kept until the task is merged into develop. The versions of the branch issues will be updated as its develop version. Transient versions might be removed when the branch is merged.
+Transient versions are particular versions for long tasks. It will be kept until the task is merged into develop. The version of branch issues will be updated as its develop version and removed when the branch is merged.
 Naming convention for transient versions is to use develop version name as suffix, for example, DWB_cherry. 
 
 # Patches and Hotfixes
