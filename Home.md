@@ -43,6 +43,14 @@ We are using [JIRA](http://jira.cubrid.org/browse/CBRD). Please visit [JIRA](htt
 ![Transitions from REVIEW IN PROGRESS and REVIEWED](http://jira.cubrid.org/secure/attachment/1011186/dev%20process.005.png)
 ![Transitions from RESOLVED and CLOSED](http://jira.cubrid.org/secure/attachment/1011185/dev%20process.006.png)
 
+## Versions
+
+There are two types of version in JIRA:
+* Permanent Version: versions for major, minor and patch releases, e.g, banana pie(10.1), cherry
+* Transient Version(subversion): versions for task branches, e.g, DWB_cherry
+
+Transient versions are particular versions for long tasks. It will be kept until the task is merged into develop. Naming convention for transient versions is to use develop version name as suffix, for example, DWB_cherry. 
+
 # Patches and Hotfixes
 
 Patches will be accumulated in order to avoid any regression with an upgrade. One of our policies for patches is to supply up-to-date patch version of its release branch and guide users to upgrade their builds to it. For example, when one uses _10.0.1_ and the latest patch version of 10.0 is _10.0.5_, our first choice should be to ship _10.0.6_ with the fix of the issue. When it is hard for the client, we have to deliver a hotfix as _10.0.1-\<one\>_. 
