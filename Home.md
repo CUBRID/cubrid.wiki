@@ -2,6 +2,10 @@
 
 This wiki page shows our working process. 
 
+# Tutorials for newbies
+
+Please find [Tutorial for CUBRID development](http://jira.cubrid.org/secure/attachment/1013386/CUBRID%20dev.pdf). It presents our dev and QA process.
+
 # Branching
 
 We are going to adopt [Vincent Drissen Model](http://nvie.com/posts/a-successful-git-branching-model/) with tweaks. Since we are going to work on GitHub, developers will fork the project and develop. Please refer [the first figure](http://www.dalescott.net/wp-content/uploads/2012/09/centralized-github-4.png) of [the page](http://www.dalescott.net/2012/09/14/using-gitflow-with-githubs-fork-pull-model/).
