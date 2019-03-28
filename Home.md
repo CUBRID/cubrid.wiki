@@ -4,7 +4,7 @@ This wiki page shows our working process.
 
 # Tutorials for newbies
 
-Please find [Tutorial for CUBRID development](http://jira.cubrid.org/secure/attachment/1013386/CUBRID%20dev.pdf). It presents our dev and QA process.
+Please find [Tutorial for CUBRID development](http://jira.cubrid.org/secure/attachment/1013387/CUBRID%20dev.pdf). It presents our dev and QA process.
 
 # Branching
 
