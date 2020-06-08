@@ -1,13 +1,13 @@
 # CUBRID Contributor’s Agreement
 
-In order to clarify the intellectual property license granted with Contributions from any person or entity, each Contributor must indicate your agreement to the terms below by completing and signing the CUBRID Contributor’s Agreement ("CCA") and returning it to Search Solution Corporation ("Search Solution”). If you accept and agree to the following terms and conditions for Your present and future Contributions submitted to Search Solution, fill in the information requested below and provide your signature. Please read this agreement carefully before signing and keep a copy for your records.
+In order to clarify the intellectual property license granted with Contributions from any person or entity, each Contributor must indicate your agreement to the terms below by completing and signing the CUBRID Contributor’s Agreement ("CCA") and returning it to CUBRID Foundation ("CF”). If you accept and agree to the following terms and conditions for Your present and future Contributions submitted to CF, fill in the information requested below and provide your signature. Please read this agreement carefully before signing and keep a copy for your records.
 
 ***
 
 ## Definitions
 The term “Contribution” means any original work of authorship, including any modifications or additions to an existing work, or any code, patch, tool, sample, graphic, specification, manual, documentation, or any other material posted or submitted by you to a project.
 
-The term "You" (or "Your") shall mean the copyright owner or legal entity authorized by the copyright owner that is making this Agreement with Search Solution. For legal entities, the entity making a Contribution and all other entities that control, are controlled by, or are under common control with that entity are considered to be a single Contributor.
+The term "You" (or "Your") shall mean the copyright owner or legal entity authorized by the copyright owner that is making this Agreement with CF. For legal entities, the entity making a Contribution and all other entities that control, are controlled by, or are under common control with that entity are considered to be a single Contributor.
 
 ***
 
@@ -28,7 +28,7 @@ The term "You" (or "Your") shall mean the copyright owner or legal entity author
 ## Contributions
 * it is an original work and that you can legally grant the rights set out in these terms;
 * it does not to the best of your knowledge violate any third party's copyrights, trademarks, patents, or other intellectual property rights;
-* you represent that you have received permission to make Contributions on behalf of your employer, that your employer has waived such rights for your Contributions to Search Solution;
+* you represent that you have received permission to make Contributions on behalf of your employer, that your employer has waived such rights for your Contributions to CF;
 * you are legally entitled to grant the above licenses and to sign this agreement on behalf of your employer if your employer has rights to intellectual property that you create that includes your Contributions.
 
 
@@ -36,7 +36,7 @@ The term "You" (or "Your") shall mean the copyright owner or legal entity author
 ## Other
 Except as set out above, you keep all right, title, and interest in your contribution. The rights that you grant to us under these terms are effective on the date you first submitted a contribution to us, even if your submission took place before the date you sign these terms. Any contribution we make available under any license will also be made available under a suitable FSF (Free Software Foundation) or OSI (Open Source Initiative) approved license.
 
-You may submit what is not Your original work to Search Solution separately from any Contribution by identifying the complete details of its source and of any license or other restriction (including, but not limited to, related patents, trademarks, and license agreements) of which you are personally aware, and conspicuously marking the work as "Submitted on behalf of a third-party: [named here]"
+You may submit what is not Your original work to CF separately from any Contribution by identifying the complete details of its source and of any license or other restriction (including, but not limited to, related patents, trademarks, and license agreements) of which you are personally aware, and conspicuously marking the work as "Submitted on behalf of a third-party: [named here]"
 
 Please fill in with your contact information (print clearly)
 
