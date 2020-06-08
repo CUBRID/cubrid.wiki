@@ -1,6 +1,6 @@
 # CUBRID Contributor’s Agreement
 
-In order to clarify the intellectual property license granted with Contributions from any person or entity, each Contributor must indicate your agreement to the terms below by completing and signing the CUBRID Contributor’s Agreement ("CCA") and returning it to CUBRID Foundation LLC ("CUBRID Foundation"). If you accept and agree to the following terms and conditions for Your present and future Contributions submitted to CUBRID Foundation, fill in the information requested below and provide your signature. Please read this agreement carefully before signing and keep a copy for your records.
+In order to clarify the intellectual property license granted with Contributions from any person or entity, each Contributor must indicate your agreement to the terms below by completing and signing the CUBRID Contributor’s Agreement ("CCA") and returning it to CUBRID Foundation, LLC ("CUBRID Foundation"). If you accept and agree to the following terms and conditions for Your present and future Contributions submitted to CUBRID Foundation, fill in the information requested below and provide your signature. Please read this agreement carefully before signing and keep a copy for your records.
 
 ***
 
